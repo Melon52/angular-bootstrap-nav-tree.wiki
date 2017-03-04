@@ -2,4 +2,4 @@ Welcome to my angular-bootstrap-nav-tree fork.  The purpose of this fork is for 
 
 If I understand what I've done, then all the available non-conflict pull requests have been merged into my fork's master; 3 pull requests with conflicts have not been merged, and one pull request is no longer available on that person's repo.
 
-If you'd like to contribute, let me know, and I'll give you write access.
+If you'd like to contribute, let me know, and I'll give you write access.  (At that point, I'll also be more careful not to break anything.)
